@@ -117,13 +117,8 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 ## Author
 
-`Rasmo Wanyama`
+Surabh Chavhan
 
-`Data Analyst/Data Scientist`
-
-Let's connect on LinkedIn:
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rasmo-/) 
 
 ---
 
